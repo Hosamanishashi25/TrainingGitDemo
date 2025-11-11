@@ -4,7 +4,7 @@ Here’s a simple, complete, and runnable Python program that takes a number fro
 
 def is_even(number):
     """Return True if number is even, else False."""
-    return number % 2 == 0
+    return number % 4 == 0
 
 try:
     # Take input from the user
